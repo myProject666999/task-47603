@@ -4,3 +4,10 @@
 *.key
 secrets/
 *.token
+
+# Rust 构建产物
+engine/target/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/

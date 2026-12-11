@@ -1,0 +1,19 @@
+[package]
+name = "reconcile-engine"
+version = "0.1.0"
+edition = "2021"
+description = "LLM 网关对账高性能引擎（与 Python 参考引擎语义逐字节一致）"
+
+[lib]
+name = "reconcile_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "reconcile-bench"
+path = "src/bin/bench.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
